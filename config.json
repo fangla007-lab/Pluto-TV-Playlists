@@ -1,6 +1,30 @@
 {
   "outdir": "./output",
-  "clientID": "165472ed-64fa-4894-b5c9-66d6b56c3f78",
+  "clientID": "  {
+  "outdir": "./output",
+  "clientID": "D449ea01-a27f-4a49-aa5e-f058a284f19c",
+  "mapping": {
+    "us": "45.50.96.71",
+    "uk": "51.89.255.67",
+    "ca": "23.227.38.65",
+    "de": "91.107.201.140",
+    "fr": "51.210.0.1",
+    "es": "82.98.134.10",
+    "it": "79.137.44.85"
+  },
+  "all": false,
+  "group": "genre",
+  "regionalize": false,
+  "excludeGroups": false,
+  "excludeChannels": false,
+  "uniqueClientid": false,
+  "randomClientid": false,
+  "refresh": 0,
+  "xTvgUrl": false,
+  "ondemand": false,
+  "vlcopts": false,
+  "pipeopts": false
+} ",
   "mapping": {
     "us": "45.50.96.71",
     "uk": "51.89.255.67",
